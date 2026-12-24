@@ -46,7 +46,7 @@ cp analysis/*.md viewer/src/content/analyses/
 ## Conventions for analysis files
 - Filename: `{Company|Sector}_{Descriptor}_Date.md`
 - Date in filename: `YYYY-MM-DD` or `MonYYYY`
-- Sections: Business Model → Moat → Financials → Valuation → Risks → Strategy → Austrian View
+- Sections: Business Model → Moat → Strategy → Risks → Financials → Scenarios → Valuation → Austrian View
 - Conservative valuation bias: explicit assumption evolution, probability-weighted optionality
 
 ## Working with this repo
