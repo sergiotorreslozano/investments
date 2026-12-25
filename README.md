@@ -9,7 +9,6 @@ analysis/          # Markdown research documents (source of truth)
 template.md        # Generic analysis skeleton with inline GUIDE comments
 AGENTS.md          # Repo conventions for agents
 README.md          # Index + how to write an analysis
-viewer/            # Astro + React + MDX static site
 ```
 
 ## Analyses
@@ -34,14 +33,14 @@ Start from [`template.md`](template.md) — it is a clean skeleton with one shor
 **How to fill it in:**
 - Keep the subsections relevant to the company; delete or mark as not applicable the rest.
 - Separate observed facts from assumptions, and date every figure.
-- Follow the `<!-- GUIDE: ... -->` instructions; they are hidden when rendered by the viewer.
+- Follow the `<!-- GUIDE: ... -->` instructions.
 
 **Cleanup:** once the analysis is written, strip every GUIDE line in one pass and add the title, date and purpose at the top:
 ```bash
 sed -i '' '/^<!-- GUIDE:/d' analysis/<file>.md
 ```
 
-**Publish:** copy the finished file to `viewer/src/content/analyses/` and run `npm run build` in `viewer/`.
+Save the finished file in `analysis/` — GitHub renders Markdown directly.
 
 ## License
 
