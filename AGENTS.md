@@ -13,7 +13,8 @@ viewer/            # Astro + React + MDX static site
     layouts/Layout.astro
   package.json
   astro.config.mjs
-README.md          # Index + framework summary
+README.md          # Index + how to write an analysis
+template.md        # Generic analysis skeleton with inline GUIDE comments
 LICENSE            # Apache 2.0
 ```
 
@@ -48,9 +49,10 @@ cp analysis/*.md viewer/src/content/analyses/
 - Date in filename: `YYYY-MM-DD` or `MonYYYY`
 - Sections: Business Model → Moat → Strategy → Risks → Financials → Scenarios → Valuation → Austrian View
 - Conservative valuation bias: explicit assumption evolution, probability-weighted optionality
+- Skeleton: `template.md`; fill-in instructions and GUIDE cleanup: `README.md` ("Writing an analysis")
 
 ## Working with this repo
 - **Read analyses**: `read` or `glob` on `analysis/`
-- **Write analyses**: Add to `analysis/` with filename convention above
+- **Write analyses**: Copy `template.md` to `analysis/` using the filename convention above, then follow `README.md` ("Writing an analysis")
 - **Viewer dev**: `cd viewer && npm run dev`
 - **No test/lint/CI** — pure document archive + static site
